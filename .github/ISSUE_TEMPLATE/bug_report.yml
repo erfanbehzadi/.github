@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a reproducible problem in a repository.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing issues first. Remove credentials, tokens, private hostnames, and personal information from all examples and logs."
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Release, tag, or commit SHA being used.
+      placeholder: "e.g. v1.0.0 or commit SHA"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and relevant tool versions.
+      placeholder: "OS, Docker/Compose, Kubernetes, Zabbix, Nginx, etc."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest sequence that reproduces the problem.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Redact secrets, tokens, private IPs, hostnames, and personal data.
+      render: text
+    validations:
+      required: false
